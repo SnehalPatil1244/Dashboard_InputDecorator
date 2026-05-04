@@ -1,0 +1,41 @@
+<div class="card recipe-card shadow h-100">
+    <img src= "getRecipe.image" class="card-img-top">
+    <div class="card-body">
+        <h5 class="card-title">{{getRecipe.name}}</h5>
+        <p>
+            <b>Cuisine:</b> {{getRecipe.cuisine}}
+        </p>
+        <p>
+            <b>Difficulty:</b> {{getRecipe.difficulty}}
+        </p>
+        <p>
+            ⭐ {{getRecipe.rating}} ({{getRecipe.reviewCount}} reviews)
+        </p>
+        <p>
+            ⏱ Prep: {{getRecipe.prepTimeMinutes}} min
+        </p>
+        <p>
+            🔥 Cook: {{getRecipe.cookTimeMinutes}} min
+        </p>
+        <p>
+
+            🍽 Servings: {{getRecipe.servings}}
+        </p>
+        <hr>
+        <h6>Ingredients</h6>
+        <ul>
+            {{getRecipe.ingredients}}
+        </ul>
+        <h6>Instructions</h6>
+        <ol>
+            {{getRecipe.instructions}}
+        </ol>
+    </div>
+
+    <div class="card-footer d-flex justify-content-between">
+        <button  class="btn btn-outline-primary btn-sm">Edit</button>
+        <button  class="btn btn-outline-danger btn-sm">Remove</button>
+    </div>
+
+
+    

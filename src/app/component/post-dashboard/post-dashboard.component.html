@@ -1,0 +1,22 @@
+<div class="row" *ngIf="postArr.length > 0; else nopost">
+    <div class="col-md-4" *ngFor="let post of postArr">
+        <app-post-card [getpost]="post"></app-post-card>
+    </div>
+    </div>
+    <ng-template #nopost>
+        <p class=" alert alert-info">No Post Data !!</p>
+    </ng-template>
+
+
+<div class="row" *ngIf="recipeArr.length > 0; else norecipe">
+    <div class="col-md-4" *ngFor="let recipe of recipeArr">
+        <app-recipes [getRecipe]="recipe"></app-recipes>
+    </div>
+    </div>
+    
+    <ng-template #norecipe>
+        <p class="alert alert-info">
+            No Recipe Data !!
+        </p>
+    </ng-template>
+

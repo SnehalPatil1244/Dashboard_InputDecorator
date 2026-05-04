@@ -1,0 +1,72 @@
+import { Irecipe } from "../models/recipe";
+
+  export const recipeData : Array<Irecipe> = [
+  {
+    name: 'Margherita Pizza',
+    ingredients: ['Pizza dough', 'Tomato sauce', 'Mozzarella cheese', 'Basil'],
+    instructions: ['Prepare dough', 'Add sauce', 'Add cheese', 'Bake at 220°C for 15 min'],
+    prepTimeMinutes: 20,
+    cookTimeMinutes: 15,
+    servings: 4,
+    difficulty: 'Easy',
+    cuisine: 'Italian',
+    caloriesPerServing: 280,
+    tags: ['Pizza', 'Italian'],
+    userId: 101,
+    image: 'https://images.ctfassets.net/j8tkpy1gjhi5/5OvVmigx6VIUsyoKz1EHUs/b8173b7dcfbd6da341ce11bcebfa86ea/Salami-pizza-hero.jpg',
+    rating: 4.5,
+    reviewCount: 120,
+    mealType: ['Dinner']
+  },
+  {
+    name: 'Veg Fried Rice',
+    ingredients: ['Rice', 'Vegetables', 'Soy sauce', 'Oil'],
+    instructions: ['Boil rice', 'Saute vegetables', 'Mix rice with sauce'],
+    prepTimeMinutes: 15,
+    cookTimeMinutes: 10,
+    servings: 3,
+    difficulty: 'Easy',
+    cuisine: 'Chinese',
+    caloriesPerServing: 250,
+    tags: ['Rice', 'Quick'],
+    userId: 102,
+    image: 'https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_960,w_960//InstamartAssets/2/schezwan_fried_rice.webp?updatedAt=1730797766608',
+    rating: 4.3,
+    reviewCount: 80,
+    mealType: ['Lunch']
+  },
+  {
+    name: 'Chicken Curry',
+    ingredients: ['Chicken', 'Onion', 'Tomato', 'Spices'],
+    instructions: ['Cook onion', 'Add spices', 'Add chicken', 'Simmer'],
+    prepTimeMinutes: 25,
+    cookTimeMinutes: 30,
+    servings: 5,
+    difficulty: 'Medium',
+    cuisine: 'Indian',
+    caloriesPerServing: 350,
+    tags: ['Spicy', 'Curry'],
+    userId: 103,
+    image: 'https://www.whiskaffair.com/wp-content/uploads/2021/10/Andhra-Chicken-Curry-2-3.jpg',
+    rating: 4.7,
+    reviewCount: 150,
+    mealType: ['Dinner']
+  },
+  {
+    name: 'Pancakes',
+    ingredients: ['Flour', 'Milk', 'Eggs', 'Sugar'],
+    instructions: ['Mix ingredients', 'Pour batter', 'Cook on pan'],
+    prepTimeMinutes: 10,
+    cookTimeMinutes: 10,
+    servings: 2,
+    difficulty: 'Easy',
+    cuisine: 'American',
+    caloriesPerServing: 200,
+    tags: ['Breakfast', 'Sweet'],
+    userId: 104,
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm8tFhETjB2FpLOiOh-D4eiIY_SFIWYqdSQg&s',
+    rating: 4.4,
+    reviewCount: 60,
+    mealType: ['Breakfast']
+  }
+];
