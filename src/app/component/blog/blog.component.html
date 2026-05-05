@@ -1,0 +1,24 @@
+ <mat-card>
+                <div class="card h-100">
+                    <div class="card-header text-center">
+                        <h5 class="card-title">{{getblog.title}}</h5>
+                    </div>
+                    <div class="card-body">
+                        <h6 class="card-subtitle mb-2 text-muted">
+                            By{{getblog.author}}
+                        </h6>
+
+                        <span class="badge text-primary mb-2">
+                          {{getblog.category}}
+                        </span>
+
+                        <p class="card-text">
+                         {{getblog.content}}
+                        </p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-between">
+                        <button mat-mini-fab color="primary" class="btn-sm"><mat-icon>edit</mat-icon></button>
+                        <button mat-mini-fab color="warn" class="btn-sm"><mat-icon>delete</mat-icon></button>
+                    </div>
+                </div>
+            </mat-card>

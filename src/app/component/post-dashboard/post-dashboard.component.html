@@ -20,3 +20,12 @@
         </p>
     </ng-template>
 
+    <div class="row" *ngIf="blogArr.length > 0; else noblog">
+        <div class="col-md-4" *ngFor="let blog of blogArr">
+            <app-blog [getblog]="blog"></app-blog>
+        </div>
+    </div>
+    <ng-template #noblog>
+        <p class="alert alert-info">No Blog Data !!</p>
+    </ng-template>
+

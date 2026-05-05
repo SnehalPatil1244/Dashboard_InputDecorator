@@ -9,13 +9,15 @@ import {MatButtonModule} from '@angular/material/button';
 import {MatIconModule} from '@angular/material/icon';
 import {MatCardModule} from '@angular/material/card';
 import { RecipesComponent } from './component/recipes/recipes.component';
+import { BlogComponent } from './component/blog/blog.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     PostDashboardComponent,
     PostCardComponent,
-    RecipesComponent
+    RecipesComponent,
+    BlogComponent
   ],
   imports: [
     BrowserModule,
